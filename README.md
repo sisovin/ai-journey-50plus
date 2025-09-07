@@ -1,73 +1,78 @@
-# Welcome to your Lovable project
+# 28-Day AI Challenge for Men Over 50  
+Discover, Learn, and Enjoy AI — 15 Minutes a Day
 
-## Project info
+---
 
-**URL**: https://lovable.dev/projects/35e929c6-3f17-4575-8b56-29b1be6b43e4
+## Purpose
 
-## How can I edit this code?
+This challenge is designed for men over 50 who want to explore Artificial Intelligence in a simple, structured, and enjoyable way. No tech background required — just curiosity and a willingness to try something new.
 
-There are several ways of editing your application.
+**By the end of 28 days, you’ll:**  
+- Understand what AI can do for your personal and professional life  
+- Gain hands-on experience with popular AI tools  
+- Build confidence in using AI for creativity, productivity, and problem-solving
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/35e929c6-3f17-4575-8b56-29b1be6b43e4) and start prompting.
+## How It Works
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Duration:** 28 days  
+- **Time Commitment:** 15 minutes a day  
+- **Start Anytime:** Continue until you complete all 28 days  
+- **Approach:** Learn by doing — small, guided tasks each day
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Weekly Focus Areas
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+| Week   | Theme                              | Tools & Activities                                                                                                   | Outcome                                                                     |
+|--------|------------------------------------|---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| Week 1 | Getting Comfortable with AI        | ChatGPT – Learn how to ask better questions (prompt engineering)<br>Perplexity – Get quick, reliable answers        | You’ll know how to talk to AI and get useful, accurate responses            |
+| Week 2 | Organizing Life & Tracking Habits  | Notion AI – Create a simple habit tracker<br>Learn to set reminders and organize ideas                              | You’ll have a personal AI-powered system to track goals and routines        |
+| Week 3 | Exploring Creativity with Images   | Midjourney – Create stunning images from text prompts<br>DALL·E – Make fun, comic-style visuals                     | You’ll be able to turn ideas into visuals for hobbies, family, or social media |
+| Week 4 | Telling Stories & Sharing Knowledge| Runway – Make short explainer videos<br>Combine text, images, and voice                                             | You’ll create a short AI-assisted video to share with friends or online     |
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Daily Structure
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Each day follows a simple pattern:
 
-# Step 3: Install the necessary dependencies.
-npm i
+1. **Learn** – Read a short tip or watch a 2-minute tutorial  
+2. **Try** – Complete a small task using the day’s AI tool  
+3. **Reflect** – Note what worked, what didn’t, and how it could help you in real life
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+---
 
-**Edit a file directly in GitHub**
+## Why This Works for Men Over 50
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- **Low Time Commitment** – Just 15 minutes a day  
+- **Practical Examples** – Focus on real-life uses: planning trips, organizing hobbies, creating family keepsakes  
+- **Confidence Building** – Start with easy wins, then progress to more creative projects  
+- **Social Connection** – Share your creations with friends, family, or online communities
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Example Day
 
-## What technologies are used for this project?
+**Day 5 – ChatGPT for Everyday Questions**  
+- **Learn:** How to ask AI for a recipe based on what’s in your fridge  
+- **Try:** Ask ChatGPT for a 3-ingredient dinner idea  
+- **Reflect:** Did the answer save you time or give you a new idea?
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## End Goal
 
-## How can I deploy this project?
+By Day 28, you’ll have:  
+- A personal AI toolkit you know how to use  
+- Confidence to explore new AI tools on your own  
+- A collection of AI-created content — text, images, and video — that you can share or keep
 
-Simply open [Lovable](https://lovable.dev/projects/35e929c6-3f17-4575-8b56-29b1be6b43e4) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## Call to Action
 
-Yes, you can!
+**Start today. In one month, you’ll be surprised at how naturally AI fits into your daily life.**
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+---
